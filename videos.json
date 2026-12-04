@@ -1,5 +1,11 @@
 [
  {
+  "id": "OwmqrBWzZaQ",
+  "title": "Manga Red vs Giovanni",
+  "sub": "6v6 Pokémon Adventures",
+  "date": "2026-12-04"
+ },
+ {
   "id": "JLg_IG8BZR8",
   "title": "Volo vs Rei",
   "sub": "Full 6v6 Pokémon Battle at the Temple of Sinnoh",
@@ -28,11 +34,5 @@
   "title": "Cynthia vs Cyrus",
   "sub": "Pokémon Battle at Spear Pillar",
   "date": "2026-11-29"
- },
- {
-  "id": "Ey4CdsupTCU",
-  "title": "Ash vs Tobias: The Rematch",
-  "sub": "Full 6v6 Pokémon Battle Story",
-  "date": "2026-11-28"
  }
 ]
