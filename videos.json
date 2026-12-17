@@ -1,5 +1,11 @@
 [
  {
+  "id": "iA9ErpeNByQ",
+  "title": "Guzma vs Professor Kukui",
+  "sub": "Team Skull Boss vs Alola Professor 6v6 Pokémon Battle in Po Town",
+  "date": "2026-12-17"
+ },
+ {
   "id": "lluXWPLiUEY",
   "title": "Lt. Surge vs Elesa",
   "sub": "Kanto vs Unova Electric Gym Leader 6v6 Pokémon Battle in Nimbasa Gym",
@@ -28,11 +34,5 @@
   "title": "N vs Hilbert",
   "sub": "Full 6v6 Pokémon Battle in N's Castle",
   "date": "2026-12-12"
- },
- {
-  "id": "lMDBieXa_KM",
-  "title": "N vs Lillie",
-  "sub": "Full 6v6 Pokémon Battle at the Ilex Forest Shrine",
-  "date": "2026-12-10"
  }
 ]
