@@ -1,5 +1,11 @@
 [
  {
+  "id": "natdJXKQBFA",
+  "title": "Leon vs Victor",
+  "sub": "Full 6v6 Pokémon Battle in Wyndon Stadium",
+  "date": "2026-12-20"
+ },
+ {
   "id": "dZoimOHOnBI",
   "title": "Nemona vs Geeta",
   "sub": "Paldea Champions 6v6 Pokémon Battle at the Paldea Pokémon League",
@@ -28,11 +34,5 @@
   "title": "Sabrina vs Agatha",
   "sub": "Psychic Gym Leader vs Ghost Elite Four 6v6 Pokémon Battle in Saffron Gym",
   "date": "2026-12-15"
- },
- {
-  "id": "J58x90REHKk",
-  "title": "Lusamine vs Guzma",
-  "sub": "Aether President vs Team Skull Boss 6v6 Pokémon Battle on Aether Paradise",
-  "date": "2026-12-14"
  }
 ]
