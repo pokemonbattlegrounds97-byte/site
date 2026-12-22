@@ -1,5 +1,11 @@
 [
  {
+  "id": "Orv3DxhSwJ8",
+  "title": "Elesa vs Clemont",
+  "sub": "Unova vs Kalos Electric Gym Leader 6v6 Pokémon Battle in Nimbasa Gym",
+  "date": "2026-12-22"
+ },
+ {
   "id": "bFSo6PbV_Hs",
   "title": "Professor Kukui vs Hala",
   "sub": "Alola Elite Four vs Kahuna 6v6 Pokémon Battle in Iki Town",
@@ -28,11 +34,5 @@
   "title": "Guzma vs Professor Kukui",
   "sub": "Team Skull Boss vs Alola Professor 6v6 Pokémon Battle in Po Town",
   "date": "2026-12-17"
- },
- {
-  "id": "lluXWPLiUEY",
-  "title": "Lt. Surge vs Elesa",
-  "sub": "Kanto vs Unova Electric Gym Leader 6v6 Pokémon Battle in Nimbasa Gym",
-  "date": "2026-12-16"
  }
 ]
