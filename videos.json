@@ -1,5 +1,11 @@
 [
  {
+  "id": "5Eu322lMVi4",
+  "title": "Mars vs Jupiter",
+  "sub": "Team Galactic Commanders 6v6 Pokémon Battle at Galactic HQ",
+  "date": "2026-12-23"
+ },
+ {
   "id": "Orv3DxhSwJ8",
   "title": "Elesa vs Clemont",
   "sub": "Unova vs Kalos Electric Gym Leader 6v6 Pokémon Battle in Nimbasa Gym",
@@ -28,11 +34,5 @@
   "title": "Lorelei vs Glacia",
   "sub": "Kanto vs Hoenn Ice Elite Four 6v6 Pokémon Battle in Icefall Cave",
   "date": "2026-12-18"
- },
- {
-  "id": "iA9ErpeNByQ",
-  "title": "Guzma vs Professor Kukui",
-  "sub": "Team Skull Boss vs Alola Professor 6v6 Pokémon Battle in Po Town",
-  "date": "2026-12-17"
  }
 ]
