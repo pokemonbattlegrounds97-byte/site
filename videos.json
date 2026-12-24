@@ -1,5 +1,11 @@
 [
  {
+  "id": "ZchpPZg3E1I",
+  "title": "Paul vs Brandon",
+  "sub": "6v4 Pokémon Battle at the Battle Pyramid",
+  "date": "2026-12-24"
+ },
+ {
   "id": "5Eu322lMVi4",
   "title": "Mars vs Jupiter",
   "sub": "Team Galactic Commanders 6v6 Pokémon Battle at Galactic HQ",
@@ -28,11 +34,5 @@
   "title": "Nemona vs Geeta",
   "sub": "Paldea Champions 6v6 Pokémon Battle at the Paldea Pokémon League",
   "date": "2026-12-19"
- },
- {
-  "id": "_Uvw-MV8tLw",
-  "title": "Lorelei vs Glacia",
-  "sub": "Kanto vs Hoenn Ice Elite Four 6v6 Pokémon Battle in Icefall Cave",
-  "date": "2026-12-18"
  }
 ]
