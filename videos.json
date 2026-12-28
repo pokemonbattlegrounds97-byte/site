@@ -1,5 +1,11 @@
 [
  {
+  "id": "nWun7Rqn0NA",
+  "title": "Yellow vs Lance",
+  "sub": "Full 6v6 Pokémon Battle on Cerise Island",
+  "date": "2026-12-28"
+ },
+ {
   "id": "OSGx_FzqhJI",
   "title": "Agatha vs Phoebe",
   "sub": "Kanto vs Hoenn Ghost Elite Four 6v6 Pokémon Battle on Mt. Pyre",
@@ -28,11 +34,5 @@
   "title": "Mars vs Jupiter",
   "sub": "Team Galactic Commanders 6v6 Pokémon Battle at Galactic HQ",
   "date": "2026-12-23"
- },
- {
-  "id": "Orv3DxhSwJ8",
-  "title": "Elesa vs Clemont",
-  "sub": "Unova vs Kalos Electric Gym Leader 6v6 Pokémon Battle in Nimbasa Gym",
-  "date": "2026-12-22"
  }
 ]
