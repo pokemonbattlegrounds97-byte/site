@@ -1,5 +1,11 @@
 [
  {
+  "id": "iw7hKDBeNqE",
+  "title": "Courtney vs Shelly",
+  "sub": "Team Magma vs Team Aqua 6v6 Pokémon Battle at Mt. Chimney",
+  "date": "2026-12-29"
+ },
+ {
   "id": "nWun7Rqn0NA",
   "title": "Yellow vs Lance",
   "sub": "Full 6v6 Pokémon Battle on Cerise Island",
@@ -28,11 +34,5 @@
   "title": "Paul vs Brandon",
   "sub": "6v4 Pokémon Battle at the Battle Pyramid",
   "date": "2026-12-24"
- },
- {
-  "id": "5Eu322lMVi4",
-  "title": "Mars vs Jupiter",
-  "sub": "Team Galactic Commanders 6v6 Pokémon Battle at Galactic HQ",
-  "date": "2026-12-23"
  }
 ]
