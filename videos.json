@@ -1,5 +1,11 @@
 [
  {
+  "id": "5Cv9NiklMNs",
+  "title": "Bertha vs Clay",
+  "sub": "Sinnoh Elite Four vs Unova Gym Leader 6v6 Pokémon Battle in the Driftveil Gym",
+  "date": "2026-12-31"
+ },
+ {
   "id": "eG9ypKNN47w",
   "title": "Hala vs Chuck",
   "sub": "Alola Kahuna vs Johto Gym Leader 6v6 Pokémon Battle in Iki Town",
@@ -28,11 +34,5 @@
   "title": "Clair vs Drayden",
   "sub": "Johto vs Unova Dragon Gym Leader 6v6 Pokémon Battle in the Dragon's Den",
   "date": "2026-12-26"
- },
- {
-  "id": "DL0G8Ie4o_4",
-  "title": "Alder vs Geeta",
-  "sub": "Unova vs Paldea Champion 6v6 Pokémon Battle at the Paldea Pokémon League",
-  "date": "2026-12-25"
  }
 ]
